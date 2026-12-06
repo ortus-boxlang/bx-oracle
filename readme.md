@@ -312,6 +312,10 @@ component {
 }
 ```
 
+## MatchBox
+
+MatchBox, the BoxLang native runtime, does not have an Oracle driver built in. Oracle's client needs the Oracle Client libraries on the machine, which a small self contained runtime cannot ship. If you need Oracle on MatchBox, ask for it in the [MatchBox issues](https://github.com/ortus-boxlang/matchbox/issues). The built-in drivers are PostgreSQL, SQLite, MySQL, MariaDB and SQL Server.
+
 ## Development
 
 ### Prerequisites
